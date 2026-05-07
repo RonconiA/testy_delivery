@@ -1,0 +1,44 @@
+body {
+    background-color: #efefeff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section {
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+
+    url("https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1400&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+    padding: 120px 20px;
+}
+
+.card {
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.btn-danger {
+    background-color: #b22222;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #8f1a1a;
+}
+
+
+footer {
+    margin-top: auto;
+}
